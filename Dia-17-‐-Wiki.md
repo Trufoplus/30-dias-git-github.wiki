@@ -1,6 +1,6 @@
-# WIKIS
+# ¿Que es una wiki?
 
-Las wikis en GitHub son como una sección especial donde puedes crear y compartir documentación relacionada con tus proyectos. Piensa en ellas como páginas web simples dentro de tu repositorio de GitHub.
+La wiki en GitHub son como una sección especial donde puedes crear y compartir documentación relacionada con tus proyectos. Piensa en ellas como páginas web simples dentro de tu repositorio de GitHub.
 
 1. **Documentación colaborativa:** Las wikis son útiles para proporcionar documentación detallada sobre tu proyecto, como instrucciones de instalación, guías de uso, explicaciones de arquitectura, políticas de contribución, entre otros. Esto ayuda a mantener organizada la información y facilita su búsqueda para los colaboradores y usuarios del proyecto. Es como tener un manual de usuario o una guía de referencia para tu proyecto.
 

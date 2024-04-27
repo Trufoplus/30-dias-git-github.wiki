@@ -1,0 +1,1 @@
+Este repo es un fork de [Kontroldev](https://github.com/kontroldev) y El repositorio ha sido editado y modificado por [Trufoplus(Dani)](https://github.com/Trufoplus). Todos los derechos reservados para ti, para mi, para todos.

@@ -76,7 +76,7 @@ Siguiendo estos pasos, podrás crear, editar y gestionar fácilmente las página
 
 ![wikis-8](https://github.com/Trufoplus/30-dias-git-github/blob/main/Progreso/img/wikis-8.png)
 
-### Editar localmente la wiki paso a paso:
+# Editar localmente la wiki paso a paso:
 
 Lo mas comun es editar la wiki en remoto, pero si por algun motivo lo deseas hacer en local, sigue los pasos.
 

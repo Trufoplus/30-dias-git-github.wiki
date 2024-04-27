@@ -1,4 +1,4 @@
-# ¿Que es una wiki?
+# ¿Qué es una wiki?
 
 La wiki en GitHub son como una sección especial donde puedes crear y compartir documentación relacionada con tus proyectos. Piensa en ellas como páginas web simples dentro de tu repositorio de GitHub.
 

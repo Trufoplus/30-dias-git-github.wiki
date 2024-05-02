@@ -47,7 +47,7 @@ Repitiendo los pasos proporcionados, puedes clonar varios repositorios en GitHub
 7. **Creación de un Pull Request:**
    - Desde la página web de GitHub, crea un "pull request" para fusionar tus cambios en la rama principal (por ejemplo, "main").
 
-    ![desktop-3](https://github.com/Trufoplus/30-dias-git-github/blob/features/Progreso/img/desktop-3.png) 
+    ![desktop-3](https://github.com/Trufoplus/30-dias-git-github/blob/main/Progreso/img/desktop-3.png) 
 
 8. **Fusión de la Rama:**
    - Si tus cambios son aprobados, fusiona la rama creada con la rama principal a través de un "merge".

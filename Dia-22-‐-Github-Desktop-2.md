@@ -30,7 +30,7 @@ Repitiendo los pasos proporcionados, puedes clonar varios repositorios en GitHub
 2. **Publicación de la Rama en GitHub:**
    - Publica la rama en GitHub para que tus compañeros puedan ver que estás trabajando en ella, puedes darle a cualquiera de las dos opciones remarcada en amarillo en la foto.
 
-   ![desktop-2](https://github.com/Trufoplus/30-dias-git-github/blob/features/Progreso/img/desktop-2.png)
+   ![desktop-2](https://github.com/Trufoplus/30-dias-git-github/blob/main/Progreso/img/desktop-2.png)
 
 3. **Visualización de los Cambios en GitHub:**
    - Ve a la página web de GitHub para ver cómo se ven los cambios en la nueva rama que has creado.

@@ -4,7 +4,7 @@
 
 2. **Seleccionar la opción de Clonar Repositorio:** En la interfaz de GitHub Desktop, busca y selecciona la opción para clonar un repositorio, en la pestaña "File".
 
-![desktop-1](https://github.com/Trufoplus/30-dias-git-github/blob/features/Progreso/img/desktop-1.png)
+![desktop-1](https://github.com/Trufoplus/30-dias-git-github/blob/main/Progreso/img/desktop-1.png)
 
 3. **Agregar la URL del Repositorio:** Una vez que estés en la opción de clonar un repositorio, tendrás la opción de agregar la URL del repositorio que deseas clonar. Esta URL es la dirección web del repositorio en GitHub, pincha donde pone "URL".
 

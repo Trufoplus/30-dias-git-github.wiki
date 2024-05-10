@@ -1,9 +1,9 @@
 # Bienvenido a la Wiki de 30 días de Git & GitHub.
 ![30 Dias](https://media.discordapp.net/attachments/1221229403347095632/1224369721835524157/phainGitCutPink.png?ex=662db8e9&is=662c6769&hm=9de068f359efded74d9140f2ecf6a7bd67c709be867667d7013a8717a75ebfe5&=&format=webp&quality=lossless&width=721&height=241)
 
-Esta wiki sirve para documentar lo que hemos ido aprendiendo durante el [curso de Git y Github de udemy](https://www.udemy.com/share/105DNO3@BnLYSIdwOmggFvUzMjJlkupQki9HyvUMPZF2KTpxMJ6hpTG8E7p9KUvcJv4v1F0Ylw==/) y del reto iniciado en el [grupo de discord de Mouredev](https://discord.com/channels/729672926432985098/1221229403347095632) por kontroldev.
+Esta wiki sirve para documentar lo que he ido aprendiendo durante el reto de 30 días de Git & Github iniciado en el [grupo de discord de Mouredev](https://discord.com/channels/729672926432985098/1221229403347095632) por kontroldev.
 
-## Indice:
+## Contenido:
 
 - Dia 1: [Historia y fundamentos de Git](https://github.com/Trufoplus/30-dias-git-github/wiki/1.%E2%80%90-Dia-1-%E2%80%90-Historia-y-Fundamentos-de-Git)
 - Dia 2: [Configuración y uso básico de Git](https://github.com/Trufoplus/30-dias-git-github/wiki/2.%E2%80%90-Dia-2-%E2%80%90-Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-Git)
@@ -34,5 +34,5 @@ Esta wiki sirve para documentar lo que hemos ido aprendiendo durante el [curso d
 - Dia 26: [Sparse Checkout](https://github.com/Trufoplus/30-dias-git-github/wiki/Dia-26-%E2%80%90-Sparse-Checkout)
 - Dia 27: [Git & Github en VS Code](https://github.com/Trufoplus/30-dias-git-github/wiki/Dia-27-%E2%80%90-Git-&-Github-en--VS-code)
 - Dia 28: [Trunk Based Development vs Git Flow](https://github.com/Trufoplus/30-dias-git-github/wiki/Dia-28-%E2%80%90--Trunk-Based-Development-vs-Git-Flow)
-- Dia 29: [en construccion]()
-- Dia 30: [en construccion]()
+- Dia 29: [Buenas prácticas al trabajar con Git](https://github.com/Trufoplus/30-dias-git-github/wiki/Dia-29-%E2%80%90-Buenas-pr%C3%A1cticas-al-trabajar-con-Git)
+- Dia 30: [Buenas prácticas al trabajar con GitHub](https://github.com/Trufoplus/30-dias-git-github/wiki/Dia-30-%E2%80%90-Buenas-practicas-al-trabajar-con-Github)
